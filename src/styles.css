@@ -1,0 +1,42 @@
+﻿html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f0f2f5;
+}
+
+.page-card {
+  min-height: calc(100vh - 112px);
+  padding: 24px;
+  background: #fff;
+}
+
+.page-title {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.danger-link {
+  color: #ff4d4f;
+}
+
+.html-content img {
+  max-width: 100%;
+}
+
+.html-content {
+  /* 让 v-html 渲染纯文本新闻时保留 textarea 里的换行。 */
+  white-space: pre-wrap;
+}
