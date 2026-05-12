@@ -69,6 +69,8 @@ async function mockStream(text: string, options: AIGenerateOptions = {}) {
   for (const char of text) {
     if (options.signal?.aborted) throw new DOMException('AI 请求已中断', 'AbortError')
     result += char
+    // 调用 options 里的 onDelta 回调，并把当前字符 char 传进去。
+    // ?. 是可选链调用，等价于“如果 onDelta 存在就调用，不存在就跳过，不报错”。
     options.onDelta?.(char)
     await sleep(12)
   }

@@ -653,62 +653,6 @@
       "publishTime": 1664354023426
     },
     {
-      "label": "fate stay night unlimited blade works",
-      "categoryId": 2,
-      "content": "<p>fsn ubw</p>\n",
-      "region": "全球",
-      "author": "admin",
-      "roleId": 1,
-      "auditState": 1,
-      "publishState": 0,
-      "createTime": 1778481257611,
-      "star": 0,
-      "view": 0,
-      "id": 16,
-      "category": {
-        "id": 2,
-        "label": "环球经济",
-        "value": "环球经济"
-      },
-      "role": {
-        "id": 1,
-        "roleName": "超级管理员",
-        "roleType": 1,
-        "rights": {
-          "checked": [
-            "/user-manage/add",
-            "/user-manage/delete",
-            "/user-manage/update",
-            "/right-manage",
-            "/right-manage/right/list",
-            "/right-manage/role/update",
-            "/right-manage/right/update",
-            "/news-manage",
-            "/news-manage/list",
-            "/news-manage/add",
-            "/news-manage/update/:id",
-            "/news-manage/preview/:id",
-            "/news-manage/draft",
-            "/news-manage/category",
-            "/publish-manage",
-            "/publish-manage/unpublished",
-            "/publish-manage/published",
-            "/publish-manage/sunset",
-            "/user-manage",
-            "/user-manage/list",
-            "/right-manage/role/list",
-            "/right-manage/role/delete",
-            "/right-manage/right/delete",
-            "/audit-manage",
-            "/audit-manage/audit",
-            "/audit-manage/list",
-            "/home"
-          ],
-          "halfChecked": []
-        }
-      }
-    },
-    {
       "label": "钢弹的新闻",
       "categoryId": 2,
       "content": "<p>啊啊啊啊啊啊啊</p>\n<ul>\n<li>asd</li>\n</ul>\n",
@@ -849,21 +793,6 @@
       "view": 7,
       "id": 27,
       "publishTime": 1664372591713
-    },
-    {
-      "label": "123",
-      "categoryId": 2,
-      "content": "<p>啊大苏打啊阿达 打</p>\n",
-      "region": "全球",
-      "author": "admin",
-      "roleId": 1,
-      "auditState": 2,
-      "publishState": 2,
-      "createTime": 1664355131530,
-      "star": 0,
-      "view": 0,
-      "id": 28,
-      "publishTime": 1664518941836
     },
     {
       "label": "军事世界",
@@ -1056,21 +985,6 @@
       "publishTime": 1664519277907
     },
     {
-      "label": "ii",
-      "categoryId": 2,
-      "content": "12345",
-      "region": "全球",
-      "author": "admin",
-      "roleId": 1,
-      "auditState": 2,
-      "publishState": 3,
-      "createTime": 1778481246116,
-      "star": 0,
-      "view": 0,
-      "id": 39,
-      "publishTime": 1778485657162
-    },
-    {
       "label": "特朗普访华",
       "categoryId": 1,
       "content": "**标题：特朗普访华**\n\n**【本报北京讯】** 中国国家主席习近平于今日在北京人民大会堂接待了来访的美国第45任总统唐纳德·特朗普。此次访华行程是中国开展的重大外交活动之一，双方在高层互动中就双边关系及全球性议题进行了深入探讨。此次访问不仅标志着中美关系在特定阶段的重要交汇，也为未来的双边合作设定了基调。\n\n此次访华吸引了全球媒体的广泛关注。在欢迎仪式上，中美两国元首进行了简短而热烈的握手，红毯两侧的军乐团奏响两国国歌。除正式的国事活动外，访问的核心在于“对话”与“共识”。双方在会晤中重申了加强沟通的重要性，试图通过建设性的双边对话来缓解外界对双边关系未来走向的担忧。虽然外界普遍预计此次行程将涉及经济、贸易及地区安全等议题，但官方通报中未披露具体的谈判细节，而是强调双方致力于推动双边关系沿着正确轨道发展。\n\n此次特朗普访华的背景，是中美关系面临复杂国际环境的当下。作为世界上最大的两个经济体，中美关系的稳定不仅关系到两国人民的利益，也对全球经济的复苏与增长具有举足轻重的影响。外界普遍认为，此次高规格的接待体现了中方对中美关系的高度重视。\n\n在后续影响方面，此次访问被视为重塑两国战略互信的关键节点。无论双方在具体领域达成了何种口头或意向性成果，其释放出的信号——即中美双方都希望管控分歧、寻求合作——已被国际舆论广泛解读。这为接下来可能的贸易谈判及高层常态化沟通奠定了基础。分析人士指出，此次行程将有助于在国际社会动荡不安的背景下，为全球经济的平稳运行注入确定性，同时也为未来两国在其他领域的合作提供了宝贵的政治空间。",
@@ -1082,8 +996,8 @@
       "auditState": 2,
       "publishState": 2,
       "createTime": 1778485643356,
-      "star": 0,
-      "view": 1,
+      "star": 5,
+      "view": 2,
       "id": 40,
       "category": {
         "id": 1,
@@ -1130,7 +1044,7 @@
       "publishTime": 1778486062928
     },
     {
-      "label": "特朗普访华",
+      "label": "特朗普访华ds",
       "categoryId": 1,
       "content": "**特朗普访华：经贸成果显著，分歧仍需后续磋商**\n\n**导语**  \n应中国国家主席习近平邀请，美国总统特朗普于2017年11月8日至10日对中国进行国事访问。这是特朗普上任后首次访华，也是中美两国元首在年内第三次会晤。访问期间，双方就双边关系、经贸合作、国际与地区问题深入交换意见，并见证多项商业协议的签署。\n\n**事实背景**  \n此次访问正值中美关系发展关键阶段。特朗普政府上台后，美国退出《跨太平洋伙伴关系协定》（TPP），并对中美贸易逆差频繁表达不满。访问前，美方将贸易平衡、市场准入、知识产权保护等列为优先议题；中方则期望通过高层沟通稳定双边关系，推动“一带一路”倡议与美方基建计划对接。  \n访问首日，习近平主席在人民大会堂与特朗普举行会谈，强调“合作是中美两国唯一正确的选择”。两国元首共同出席中美企业家对话会，并见证签署总金额超过2500亿美元的商业合同和双向投资协议，涉及能源、航空、金融、农业等多个领域。其中，中石油与美国Cheniere Energy签署的天然气长期购销协议，创下中美能源合作历史纪录。  \n此外，双方在朝鲜半岛核问题上重申“实现半岛无核化”目标，同意通过对话解决分歧。特朗普还参观了故宫博物院，并在社交媒体上盛赞中方接待“令人难忘”。\n\n**影响与后续**  \n特朗普访华短期内提振了中美关系氛围，企业界对市场开放预期上升。但访问并未解决中美贸易结构性矛盾：美方对华贸易逆差在2018年仍持续扩大，成为后续贸易摩擦升级的导火索。访问后数月，美国依据“301调查”结果对中国商品加征关税，中方随即采取反制措施，两国经贸关系进入调整期。  \n在战略层面，此次访问确立了两国元首定期会晤机制，为后续海湖庄园、布宜诺斯艾利斯等会晤奠定基础。专家指出，特朗普访华凸显了中美“竞争与合作并存”的复杂性，双边关系在合作与摩擦中持续演进。未来，如何落实访问释放的积极信号、建立长效沟通机制，仍是双方需要谨慎处理的课题。",
       "summary": "",
@@ -1140,10 +1054,86 @@
       "roleId": 1,
       "auditState": 0,
       "publishState": 0,
-      "createTime": 1778487732688,
+      "createTime": 1778491462360,
       "star": 0,
       "view": 0,
-      "id": 41
+      "id": 41,
+      "category": {
+        "id": 1,
+        "label": "时事新闻",
+        "value": "时事新闻"
+      },
+      "role": {
+        "id": 1,
+        "roleName": "超级管理员",
+        "roleType": 1,
+        "rights": {
+          "checked": [
+            "/user-manage/add",
+            "/user-manage/delete",
+            "/user-manage/update",
+            "/right-manage",
+            "/right-manage/right/list",
+            "/right-manage/role/update",
+            "/right-manage/right/update",
+            "/news-manage",
+            "/news-manage/list",
+            "/news-manage/add",
+            "/news-manage/update/:id",
+            "/news-manage/preview/:id",
+            "/news-manage/draft",
+            "/news-manage/category",
+            "/publish-manage",
+            "/publish-manage/unpublished",
+            "/publish-manage/published",
+            "/publish-manage/sunset",
+            "/user-manage",
+            "/user-manage/list",
+            "/right-manage/role/list",
+            "/right-manage/role/delete",
+            "/right-manage/right/delete",
+            "/audit-manage",
+            "/audit-manage/audit",
+            "/audit-manage/list",
+            "/home"
+          ],
+          "halfChecked": []
+        }
+      }
+    },
+    {
+      "label": "吴宜泽赢得世锦赛冠军",
+      "categoryId": 5,
+      "content": "🔥 **吴宜泽拿下世锦赛冠军！网友：太牛了，这波必须转发！**  \n\n**导语**  \n刚刚，吴宜泽在万众瞩目的世锦赛决赛中顶住压力，一举夺冠！消息一出，瞬间刷屏各大社交平台。这位年轻选手用自己的方式，给中国体育又添了一份“排面”。  \n\n**事实背景**  \n吴宜泽，来自中国的新生代选手，此前已在多项国际赛事中崭露头角。本次世锦赛，他从小组赛一路稳扎稳打，面对强敌毫不手软。决赛中，他凭借出色的战术和稳定的心理素质，最终击败对手，将冠军奖杯收入囊中。这也是中国选手在该项目世锦赛上，时隔多年再次站上最高领奖台。  \n\n**影响/后续**  \n吴宜泽的夺冠不仅让国内粉丝沸腾，也引发了海外媒体的关注。不少体育评论员直言：“这是一场属于中国年轻一代的胜利。”赛后，吴宜泽在采访中表示，这个冠军是团队共同努力的结果，接下来会继续冲击更高目标。可以预见，他的这次突破将激励更多青少年投身这项运动，相关赛事关注度也有望迎来一波新高潮。  \n\n你觉得吴宜泽下一个目标会是奥运金牌吗？评论区聊一聊！👇",
+      "summary": "",
+      "keywords": "",
+      "region": "全球",
+      "author": "admin",
+      "roleId": 1,
+      "auditState": 2,
+      "publishState": 2,
+      "createTime": 1778494142887,
+      "star": 0,
+      "view": 0,
+      "id": 42,
+      "publishTime": 1778509834835
+    },
+    {
+      "label": "钢蛋的新闻",
+      "categoryId": 6,
+      "content": "这是钢蛋的新闻",
+      "summary": "",
+      "keywords": "",
+      "region": "北美洲",
+      "author": "钢蛋",
+      "roleId": 2,
+      "auditState": 2,
+      "publishState": 2,
+      "createTime": 1778576061012,
+      "star": 0,
+      "view": 0,
+      "id": 43,
+      "publishTime": 1778576081526
     }
   ]
 }
